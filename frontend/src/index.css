@@ -1,0 +1,167 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+    background:#eef2f7;
+}
+
+a{
+    text-decoration:none;
+}
+
+button{
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+input:focus,
+textarea:focus{
+    box-shadow:none !important;
+    border-color:#0d6efd !important;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#0d6efd;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ddd;
+}
+/* ===================================== */
+/* FULL CALENDAR - LIGHT + DARK SUPPORT */
+/* ===================================== */
+
+.calendar-dark .fc{
+    background:#111111 !important;
+    color:#ffffff !important;
+
+    --fc-page-bg-color:#111111;
+    --fc-neutral-bg-color:#111111;
+    --fc-neutral-text-color:#ffffff;
+    --fc-border-color:#333333;
+    --fc-today-bg-color:#1f2937;
+}
+
+/* COMPLETE GRID */
+
+.calendar-dark .fc-scrollgrid,
+.calendar-dark .fc-scrollgrid table,
+.calendar-dark .fc-scrollgrid-section,
+.calendar-dark .fc-view-harness,
+.calendar-dark .fc-view,
+.calendar-dark .fc-daygrid,
+.calendar-dark .fc-daygrid-body,
+.calendar-dark .fc-daygrid-body table,
+.calendar-dark .fc-theme-standard td,
+.calendar-dark .fc-theme-standard th{
+    background:#111111 !important;
+    border-color:#333 !important;
+}
+
+/* DAY CELLS */
+
+.calendar-dark .fc-daygrid-day,
+.calendar-dark .fc-daygrid-day-frame,
+.calendar-dark .fc-daygrid-day-bg{
+    background:#111111 !important;
+}
+
+/* HEADER */
+
+.calendar-dark .fc-col-header,
+.calendar-dark .fc-col-header-cell{
+    background:#181818 !important;
+}
+
+.calendar-dark .fc-col-header-cell-cushion,
+.calendar-dark .fc-toolbar-title,
+.calendar-dark .fc-daygrid-day-number{
+    color:#ffffff !important;
+}
+
+/* TOOLBAR */
+
+.calendar-dark .fc-toolbar{
+    color:#ffffff !important;
+}
+
+/* TODAY */
+
+.calendar-dark .fc-day-today{
+    background:#1d3557 !important;
+}
+
+/* GRID */
+
+.calendar-dark .fc td,
+.calendar-dark .fc th{
+    border-color:#333 !important;
+}
+
+/* BUTTONS */
+
+.calendar-dark .fc-button{
+    background:#2563eb !important;
+    border:none !important;
+}
+
+.calendar-dark .fc-button:hover{
+    background:#1d4ed8 !important;
+}
+
+.calendar-dark .fc-button:focus{
+    box-shadow:none !important;
+}
+
+/* EVENTS */
+
+.calendar-dark .fc-event{
+    border:none !important;
+}
+
+/* LIGHT MODE */
+
+.calendar-light .fc{
+    background:white;
+}
+/* =======================
+   KANBAN DARK MODE
+======================= */
+
+.bg-black{
+    background:#111111 !important;
+}
+
+.kanban-column{
+    background:#111111 !important;
+    border:1px solid #333;
+}
+
+.kanban-column .card-body{
+    background:#111111 !important;
+}
+
+.kanban-column .card{
+    background:#1b1b1b !important;
+    color:#fff;
+}
+
+.kanban-column .card:hover{
+    transform:translateY(-3px);
+}
+
+.kanban-column hr{
+    border-color:#444;
+}
